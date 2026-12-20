@@ -1,0 +1,30 @@
+
+body{
+    font-family: Arial, Helvetica,0 sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+nav{
+    margin-bottom: 20px;
+}
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #263c47;
+}
+h2{
+    color: rgb(101,46,46);
+}
+div{
+    background-color: #dfd3c3;
+    padding: 15px;
+    margin-top: 30px;
+    margin-left: 50px;
+    margin-bottom: 15px;
+    margin-right: 50px;
+    border-radius: 10px;
+}
+div p{
+    color: #263c47;
+}
